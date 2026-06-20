@@ -1,0 +1,6 @@
+{
+  "name": "குறிஞ்சித் தமிழ்",
+  "description": "முதலாம் ஆண்டு மாணவர்களுக்கான தமிழ் தேர்வு வழிகாட்டி செயலி (கூறுகள் 1 - 5)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
